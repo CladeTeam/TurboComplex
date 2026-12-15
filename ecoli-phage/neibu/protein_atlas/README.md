@@ -1,0 +1,2 @@
+# Protein atlas
+Run the scripts from the repository root. Supply the protein manifests, sequences and interaction scores separately. Build the manifest with scripts/build_protein_manifest.py and the graph with scripts/build_sparse_ppi.py. Use run_preview.sh for the k-mer preview or run_esm2_embeddings.sh and run_postprocess.sh for the embedding workflow. The analysis exports node tables, annotations and validation summaries. Figure generation is excluded.
